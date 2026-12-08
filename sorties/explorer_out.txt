@@ -1,0 +1,101 @@
+python : 3.12.5 | pandas : 3.1.1
+lignes, colonnes : (401059, 55)
+patients distincts : 1042
+lesions par patient : 1 241 9184
+
+Types des colonnes :
+float64    35
+str        18
+int64       2
+isic_id                             str
+target                            int64
+patient_id                          str
+age_approx                      float64
+sex                                 str
+anatom_site_general                 str
+clin_size_long_diam_mm          float64
+image_type                          str
+tbp_tile_type                       str
+tbp_lv_A                        float64
+tbp_lv_Aext                     float64
+tbp_lv_B                        float64
+tbp_lv_Bext                     float64
+tbp_lv_C                        float64
+tbp_lv_Cext                     float64
+tbp_lv_H                        float64
+tbp_lv_Hext                     float64
+tbp_lv_L                        float64
+tbp_lv_Lext                     float64
+tbp_lv_areaMM2                  float64
+tbp_lv_area_perim_ratio         float64
+tbp_lv_color_std_mean           float64
+tbp_lv_deltaA                   float64
+tbp_lv_deltaB                   float64
+tbp_lv_deltaL                   float64
+tbp_lv_deltaLB                  float64
+tbp_lv_deltaLBnorm              float64
+tbp_lv_eccentricity             float64
+tbp_lv_location                     str
+tbp_lv_location_simple              str
+tbp_lv_minorAxisMM              float64
+tbp_lv_nevi_confidence          float64
+tbp_lv_norm_border              float64
+tbp_lv_norm_color               float64
+tbp_lv_perimeterMM              float64
+tbp_lv_radial_color_std_max     float64
+tbp_lv_stdL                     float64
+tbp_lv_stdLExt                  float64
+tbp_lv_symm_2axis               float64
+tbp_lv_symm_2axis_angle           int64
+tbp_lv_x                        float64
+tbp_lv_y                        float64
+tbp_lv_z                        float64
+attribution                         str
+copyright_license                   str
+lesion_id                           str
+iddx_full                           str
+iddx_1                              str
+iddx_2                              str
+iddx_3                              str
+iddx_4                              str
+iddx_5                              str
+mel_mitotic_index                   str
+mel_thick_mm                    float64
+tbp_lv_dnn_lesion_confidence    float64
+
+Total malignes : 393
+iddx_full              rempli  401059  dont malignes  393 (100.0 % des malignes)
+iddx_1                 rempli  401059  dont malignes  393 (100.0 % des malignes)
+iddx_2                 rempli    1068  dont malignes  393 (100.0 % des malignes)
+iddx_3                 rempli    1065  dont malignes  393 (100.0 % des malignes)
+iddx_4                 rempli     551  dont malignes  242 ( 61.6 % des malignes)
+iddx_5                 rempli       1  dont malignes    0 (  0.0 % des malignes)
+mel_thick_mm           rempli      63  dont malignes   63 ( 16.0 % des malignes)
+mel_mitotic_index      rempli      53  dont malignes   53 ( 13.5 % des malignes)
+lesion_id              rempli   22058  dont malignes  393 (100.0 % des malignes)
+
+tbp_lv_dnn_lesion_confidence : moyenne par classe
+target
+0    97.177634
+1    81.431493
+
+Colonnes avec valeurs manquantes (taux %) :
+iddx_5                 100.00
+mel_mitotic_index       99.99
+mel_thick_mm            99.98
+iddx_4                  99.86
+iddx_3                  99.73
+iddx_2                  99.73
+lesion_id               94.50
+sex                      2.87
+anatom_site_general      1.44
+age_approx               0.70
+
+constantes : ['image_type', 'iddx_5']
+variables restantes (42) : ['age_approx', 'sex', 'anatom_site_general', 'clin_size_long_diam_mm', 'tbp_tile_type', 'tbp_lv_A', 'tbp_lv_Aext', 'tbp_lv_B', 'tbp_lv_Bext', 'tbp_lv_C', 'tbp_lv_Cext', 'tbp_lv_H', 'tbp_lv_Hext', 'tbp_lv_L', 'tbp_lv_Lext', 'tbp_lv_areaMM2', 'tbp_lv_area_perim_ratio', 'tbp_lv_color_std_mean', 'tbp_lv_deltaA', 'tbp_lv_deltaB', 'tbp_lv_deltaL', 'tbp_lv_deltaLB', 'tbp_lv_deltaLBnorm', 'tbp_lv_eccentricity', 'tbp_lv_location', 'tbp_lv_location_simple', 'tbp_lv_minorAxisMM', 'tbp_lv_nevi_confidence', 'tbp_lv_norm_border', 'tbp_lv_norm_color', 'tbp_lv_perimeterMM', 'tbp_lv_radial_color_std_max', 'tbp_lv_stdL', 'tbp_lv_stdLExt', 'tbp_lv_symm_2axis', 'tbp_lv_symm_2axis_angle', 'tbp_lv_x', 'tbp_lv_y', 'tbp_lv_z', 'attribution', 'copyright_license', 'tbp_lv_dnn_lesion_confidence']
+Colonnes texte restantes : ['sex', 'anatom_site_general', 'tbp_tile_type', 'tbp_lv_location', 'tbp_lv_location_simple', 'attribution', 'copyright_license']
+
+target=1 : 393 | target=0 : 400666
+taux de positifs : 0.0980 %
+une maligne pour 1020 benignes
+exactitude du classifieur 'toujours benin' : 0.999020

@@ -1,0 +1,30 @@
+39 variables : 34 numériques, 5 catégorielles ['sex', 'anatom_site_general', 'tbp_tile_type', 'tbp_lv_location', 'tbp_lv_location_simple']
+
+Mesure 6 — découpage
+train  lignes  301005 patients   781 positifs  263 taux 0.0874 %
+test   lignes  100054 patients   261 positifs  130 taux 0.1299 %
+
+Mesure 7 — comparaison sur le test
+Dummy {'exactitude': 0.998701, 'roc_auc': 0.5, 'pr_auc': 0.001299}
+LogReg {'exactitude': 0.843475, 'roc_auc': 0.89161, 'pr_auc': 0.029839}
+hasard (PR-AUC) : 0.0012992983788754073
+
+Mesure 8 — compromis
+seuil  rappel  precision   VP    FP    FN  alertes/1000
+0.50   0.777     0.0064   101 15632   29     157.2
+0.80   0.569     0.0127    74  5754   56      58.2
+0.90   0.446     0.0178    58  3193   72      32.5
+0.99   0.154     0.0304    20   637  110       6.6
+
+Mesure 9 — seuil retenu
+rappel visé : 0.8
+seuil       : 0.461857
+rappel obtenu : 0.8 | précision : 0.00591
+lésions examinées par maligne trouvée : 169
+faux négatifs restants : 26 sur 130
+
+Mesure 10 — paquet
+taille Ko : 9.3
+colonnes attendues : 39
+durée entraînement s : 29.2
+versions : {'python': '3.12.5', 'scikit-learn': '1.9.1', 'pandas': '3.1.1', 'numpy': '2.5.5', 'joblib': '1.6.0'}

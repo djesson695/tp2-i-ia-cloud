@@ -1,0 +1,11 @@
+.venv/
+data/
+captures/
+__pycache__/
+*.pyc
+*.md
+explorer.py
+entrainer.py
+charge.json
+.git
+.DS_Store
