@@ -17,5 +17,6 @@ DermaScan, module « Industrialisation de l'IA dans le Cloud » (YNOV, Master 2)
 | `entrainement/` | Scripts d'exploration et d'entraînement |
 | `api-s2/` | API, Dockerfile et exemple de requête (`charge.json`) |
 | `sorties/` | Sorties brutes des scripts |
+| `captures/` | Registre Azure et réponse de `/predict` |
 
 Les scripts se lancent depuis la racine, par exemple `python entrainement/entrainer.py`. Placer `train-metadata.csv` dans `data/` (non versionné). Le modèle n'est pas versionné (consigne du TP) : `entrainer.py` le recrée dans `api-s2/model/`, puis l'image se construit avec `docker build api-s2`.

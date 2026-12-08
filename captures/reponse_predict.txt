@@ -1,0 +1,8 @@
+# Réponse de /predict, image dermascan-api:1.0.0 lancée en local (08/12/2026 07:49)
+
+$ curl -X POST http://localhost:8765/predict -H "Content-Type: application/json" -d @charge.json
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 137
+
+{"decision":"pas_de_signalement","probabilite_maligne":0.101037,"rappel_cible":0.8,"seuil":0.46185670458394634,"version_modele":"1.0.0"}

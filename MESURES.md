@@ -96,7 +96,7 @@ Minimum 9,2 ms, médiane 9,5 ms, maximum 12,3 ms.
 |---|---|---|
 | Taille de l'image | 154 Mo | 512 Mo (build local arm64, non compressé) |
 | Nombre de couches (`docker history`) | 19 entrées | 20 entrées |
-| Durée de construction à froid | à relever dans MESURES S1 | 31 s (`--no-cache`, image de base déjà en local) |
+| Durée de construction à froid | non relevée | 31 s (`--no-cache`, image de base déjà en local) |
 | Paquets dans `pip freeze` | 7 | 18 |
 
 **Question 4.1.** Les dépendances passent de Flask seul à scikit-learn, pandas, numpy, joblib et gunicorn, donc un écart attendu de plusieurs centaines de Mo. Vérifié : 154 Mo → 512 Mo, soit environ +358 Mo. La taille poussée sur le registre sera différente (compressée, amd64).
@@ -138,6 +138,17 @@ Le tag `1.0.0` existait déjà (image du 2026-10-26, 46 Mo, digest `sha256:0ed66
 
 ### Mesure 17 — contrôles de nettoyage
 
-À compléter en fin de séance : espace libéré par `docker system prune`, nombre de ressources actives, coût du SKU, date de `a_detruire`, crédit restant dans Cost Management.
+Contrôles faits le 8 décembre 2026, après les séances suivantes.
 
-**Question 6.1.** À relire et corriger avec la date d'échéance réelle (le TP rappelle que cette séance, la 4 et le projet fil rouge publient dans le même registre).
+| Contrôle | Valeur |
+|---|---|
+| Espace libéré par `docker system prune` | non relevé |
+| Espace libéré en séance 1 | non relevé |
+| Ressources laissées actives dans `rg-dermascan-s1-djabou` | 1 : le registre `acrdermascandjabou` |
+| Étiquette `a_detruire` | absente : le groupe ne porte aucune étiquette |
+| Coût journalier estimé (registre Basic) | environ 0,17 $ |
+| Crédit restant (Cost Management) | 27 € |
+| Écart avec le relevé de la séance 1 | non calculable, crédit non relevé en séance 1 |
+| Observation | la date de destruction n'est écrite que dans ce document, pas sur la ressource |
+
+**Question 6.1.** Phrase corrigée : « Le registre `acrdermascandjabou` (Basic, France Central, environ 0,17 $ par jour), dans `rg-dermascan-s1-djabou`, reste actif car il contient les images `dermascan-api` (`1.0.0`, `2.0.0`, `2.1.0`, `s3-backup`) utilisées par les séances et le projet fil rouge ; il sera détruit au plus tard le 30 juin 2027. Référent : Djessim Djabou. » Je l'ai corrigée parce que le registre ne contient plus la même chose : il porte maintenant plusieurs versions de l'API de tri.
